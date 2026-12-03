@@ -1,0 +1,17 @@
+{
+  "name": "以苒纪",
+  "description": "现代化家谱管理桌面应用，基于 Tauri v2 + React，支持人物档案、家族树可视化与农历转换。",
+  "version": "26.9.30",
+  "platforms": [
+    "pc"
+  ],
+  "category": "生活工具",
+  "icon": "🌳",
+  "color": "#00A985",
+  "tags": [
+    "家谱",
+    "家族树",
+    "农历"
+  ],
+  "homepage": "https://github.com/H-ZHOWEI/yiranji"
+}
